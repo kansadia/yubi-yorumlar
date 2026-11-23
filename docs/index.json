@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "products": {
   "33427": {
    "avg": 4.9,
-   "ratings": 10,
-   "comments": 8
+   "ratings": 11,
+   "comments": 9
   },
   "33367": {
    "avg": 4.8,
-   "ratings": 18,
+   "ratings": 19,
    "comments": 9
   },
   "33330": {
@@ -18,7 +18,7 @@
   },
   "33298": {
    "avg": 5.0,
-   "ratings": 7,
+   "ratings": 8,
    "comments": 3
   },
   "33417": {
@@ -40,6 +40,11 @@
    "avg": 5.0,
    "ratings": 1,
    "comments": 1
+  },
+  "33322": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 0
   },
   "33223": {
    "avg": 5.0,
@@ -72,6 +77,11 @@
    "comments": 0
   },
   "33039": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 0
+  },
+  "33051": {
    "avg": 5.0,
    "ratings": 1,
    "comments": 0
@@ -218,8 +228,8 @@
   },
   "9035": {
    "avg": 4.9,
-   "ratings": 18,
-   "comments": 9
+   "ratings": 20,
+   "comments": 11
   },
   "9036": {
    "avg": 5.0,
