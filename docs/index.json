@@ -1,109 +1,94 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "products": {
-  "33106": {
+  "33367": {
    "avg": 4.8,
-   "ratings": 11,
-   "comments": 4
+   "ratings": 22,
+   "comments": 11
   },
   "33401": {
    "avg": 5.0,
    "ratings": 8,
    "comments": 5
   },
-  "9002": {
-   "avg": 4.8,
-   "ratings": 56,
-   "comments": 27
-  },
-  "33427": {
-   "avg": 4.9,
-   "ratings": 15,
-   "comments": 11
-  },
   "33417": {
    "avg": 4.9,
    "ratings": 13,
    "comments": 6
   },
-  "33367": {
+  "33106": {
+   "avg": 4.8,
+   "ratings": 12,
+   "comments": 4
+  },
+  "9002": {
+   "avg": 4.7,
+   "ratings": 55,
+   "comments": 26
+  },
+  "33427": {
    "avg": 4.9,
-   "ratings": 21,
-   "comments": 10
+   "ratings": 16,
+   "comments": 11
   },
   "9035": {
    "avg": 4.9,
    "ratings": 21,
    "comments": 12
   },
+  "33440": {
+   "avg": 3.0,
+   "ratings": 1,
+   "comments": 1
+  },
+  "33418": {
+   "avg": 5.0,
+   "ratings": 3,
+   "comments": 3
+  },
+  "9018": {
+   "avg": 4.9,
+   "ratings": 33,
+   "comments": 18
+  },
   "33298": {
    "avg": 5.0,
    "ratings": 8,
    "comments": 3
-  },
-  "9022": {
-   "avg": 4.6,
-   "ratings": 12,
-   "comments": 5
-  },
-  "33418": {
-   "avg": 5.0,
-   "ratings": 2,
-   "comments": 2
-  },
-  "33330": {
-   "avg": 5.0,
-   "ratings": 5,
-   "comments": 2
-  },
-  "9013": {
-   "avg": 4.9,
-   "ratings": 13,
-   "comments": 5
-  },
-  "33007": {
-   "avg": 5.0,
-   "ratings": 2,
-   "comments": 1
-  },
-  "9036": {
-   "avg": 5.0,
-   "ratings": 2,
-   "comments": 2
   },
   "9031": {
    "avg": 4.9,
    "ratings": 17,
    "comments": 12
   },
-  "9032": {
-   "avg": 4.3,
-   "ratings": 4,
-   "comments": 1
+  "9036": {
+   "avg": 5.0,
+   "ratings": 2,
+   "comments": 2
+  },
+  "33330": {
+   "avg": 5.0,
+   "ratings": 6,
+   "comments": 2
+  },
+  "9022": {
+   "avg": 4.6,
+   "ratings": 12,
+   "comments": 5
+  },
+  "9013": {
+   "avg": 4.9,
+   "ratings": 13,
+   "comments": 5
   },
   "9005": {
    "avg": 4.9,
    "ratings": 9,
    "comments": 5
   },
-  "33154": {
-   "avg": 5.0,
-   "ratings": 1,
-   "comments": 0
-  },
-  "33349": {
-   "avg": 5.0,
-   "ratings": 3,
-   "comments": 2
-  },
-  "33383": {
-   "avg": 5.0,
-   "ratings": 1,
-   "comments": 1
-  },
   "9009": {
    "avg": 4.9,
-   "ratings": 17,
+   "ratings": 18,
    "comments": 10
   },
   "9023": {
@@ -111,102 +96,27 @@
    "ratings": 2,
    "comments": 0
   },
-  "9017": {
+  "33349": {
    "avg": 5.0,
    "ratings": 3,
-   "comments": 1
-  },
-  "9018": {
-   "avg": 4.9,
-   "ratings": 33,
-   "comments": 18
-  },
-  "9028": {
-   "avg": 4.8,
-   "ratings": 6,
-   "comments": 4
-  },
-  "9001": {
-   "avg": 4.9,
-   "ratings": 8,
    "comments": 2
-  },
-  "9012": {
-   "avg": 4.6,
-   "ratings": 10,
-   "comments": 5
-  },
-  "33006": {
-   "avg": 5.0,
-   "ratings": 1,
-   "comments": 0
-  },
-  "33439": {
-   "avg": 2.0,
-   "ratings": 1,
-   "comments": 0
   },
   "9014": {
    "avg": 5.0,
    "ratings": 12,
    "comments": 6
   },
-  "9011": {
-   "avg": 5.0,
-   "ratings": 3,
-   "comments": 1
-  },
-  "33094": {
-   "avg": 5.0,
-   "ratings": 1,
-   "comments": 0
-  },
-  "9033": {
-   "avg": 5.0,
-   "ratings": 5,
-   "comments": 3
-  },
-  "9019": {
-   "avg": 4.8,
-   "ratings": 9,
-   "comments": 5
-  },
-  "9015": {
-   "avg": 4.0,
-   "ratings": 3,
-   "comments": 2
-  },
-  "33405": {
-   "avg": 5.0,
-   "ratings": 1,
-   "comments": 0
-  },
-  "9003": {
+  "9001": {
    "avg": 4.9,
-   "ratings": 16,
-   "comments": 9
-  },
-  "9016": {
-   "avg": 5.0,
-   "ratings": 6,
+   "ratings": 8,
    "comments": 2
   },
-  "33111": {
-   "avg": 5.0,
-   "ratings": 1,
+  "9032": {
+   "avg": 4.4,
+   "ratings": 5,
    "comments": 1
   },
-  "33039": {
-   "avg": 5.0,
-   "ratings": 1,
-   "comments": 0
-  },
-  "33051": {
-   "avg": 5.0,
-   "ratings": 1,
-   "comments": 0
-  },
-  "33015": {
+  "33006": {
    "avg": 5.0,
    "ratings": 1,
    "comments": 0
@@ -216,44 +126,149 @@
    "ratings": 1,
    "comments": 1
   },
-  "9030": {
-   "avg": 4.7,
-   "ratings": 3,
-   "comments": 3
+  "9028": {
+   "avg": 4.8,
+   "ratings": 6,
+   "comments": 4
   },
-  "33139": {
+  "33154": {
    "avg": 5.0,
    "ratings": 1,
    "comments": 0
   },
-  "9020": {
+  "33111": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 1
+  },
+  "9019": {
+   "avg": 4.8,
+   "ratings": 9,
+   "comments": 5
+  },
+  "4001": {
+   "avg": 4.0,
+   "ratings": 6,
+   "comments": 1
+  },
+  "33383": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 1
+  },
+  "33007": {
    "avg": 5.0,
    "ratings": 3,
    "comments": 1
+  },
+  "9033": {
+   "avg": 5.0,
+   "ratings": 5,
+   "comments": 3
+  },
+  "33439": {
+   "avg": 2.0,
+   "ratings": 1,
+   "comments": 0
+  },
+  "9017": {
+   "avg": 5.0,
+   "ratings": 3,
+   "comments": 1
+  },
+  "9012": {
+   "avg": 4.6,
+   "ratings": 10,
+   "comments": 5
+  },
+  "33051": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 0
+  },
+  "33315": {
+   "avg": 5.0,
+   "ratings": 2,
+   "comments": 2
+  },
+  "9003": {
+   "avg": 4.9,
+   "ratings": 16,
+   "comments": 9
+  },
+  "9011": {
+   "avg": 5.0,
+   "ratings": 3,
+   "comments": 1
+  },
+  "33485": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 1
+  },
+  "9015": {
+   "avg": 4.0,
+   "ratings": 3,
+   "comments": 2
+  },
+  "9021": {
+   "avg": 5.0,
+   "ratings": 2,
+   "comments": 1
+  },
+  "9016": {
+   "avg": 5.0,
+   "ratings": 6,
+   "comments": 2
   },
   "33003": {
    "avg": 4.0,
    "ratings": 1,
    "comments": 1
   },
-  "33223": {
+  "33094": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 0
+  },
+  "9008": {
    "avg": 5.0,
    "ratings": 1,
    "comments": 1
+  },
+  "9030": {
+   "avg": 4.7,
+   "ratings": 3,
+   "comments": 3
+  },
+  "33015": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 0
+  },
+  "10000": {
+   "avg": 4.4,
+   "ratings": 5,
+   "comments": 0
   },
   "33322": {
    "avg": 5.0,
    "ratings": 1,
    "comments": 0
   },
-  "4001": {
-   "avg": 4.2,
-   "ratings": 5,
+  "33139": {
+   "avg": 5.0,
+   "ratings": 1,
+   "comments": 0
+  },
+  "33223": {
+   "avg": 5.0,
+   "ratings": 1,
    "comments": 1
   },
-  "9021": {
+  "9020": {
    "avg": 5.0,
-   "ratings": 2,
+   "ratings": 3,
    "comments": 1
   }
  }
